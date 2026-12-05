@@ -1,23 +1,191 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kurt's Portfolio</title>
-    <link rel="stylesheet" href="">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[Your Name] — Digital Portfolio</title>
+  <link rel="stylesheet" href="assets/design.css" />
 </head>
 <body>
-    <div class="me">
-        <img src="assets/24-12192-785.jpg" width="200" height="200">
-        <h1>Kurtniel Toscano</h1>
-        <h2>About Me:</h2>
-        <p>A student at New Era University. In my 3rd year taking Information Technology as a program.</p>
+<header class="navbar">
+    <div class="container nav-inner">
+    <a href="#home" class="logo">Kurtniel Toscano</a>
+    <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
     </div>
-    <div class="background">
-        <h2>Professional Background</h2>
-        <div class="work-xp">
-            
+</header>
+<main id="home">
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge">BS Information Technology</span>
+                <h1>Hi, I'm <span class="highlight">Kurtniel Toscano</span>.</h1>
+                <p class="hero-bio">
+                    I'm studying Information Technology at New Era University on developing systems on different languages to become a Data Analyst, Cloud Engineer, or a Web Developer.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-photo-box">
+                <img src="assets/24-12192-785.jpg" alt="Profile Photo"/>
+            </div>
         </div>
+    </section>
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="card">
+                    <h3>Background</h3>
+                    <p></p>           
+                </div>
+                <div class="card">
+                    <h3>Education &amp; Goals</h3>
+                    <ul class="info-list">
+                        <li><strong>School:</strong>New Era University</li>
+                        <li><strong>Program:</strong>Bachelor of Science in Information Technology</li>
+                        <li><strong>Focus Areas:</strong>Web Development, Cloud, Data</li>
+                        <li><strong>Career Goal:</strong>Data Analyst, Cloud Engineer, or a Web Developer.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="card">
+                    <h3>Languages &amp; Web</h3>
+                    <div class="tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">PHP / Python / Java</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Databases &amp; Cloud</h3>
+                    <div class="tags">
+                        <span class="tag">MySQL / PostgreSQL</span>
+                        <span class="tag">NoSQL</span>
+                        <span class="tag">AWS</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Tools &amp; Security</h3>
+                    <div class="tags">
+                        <span class="tag">Git &amp; GitHub</span>
+                        <span class="tag">VS Code</span>
+                        <span class="tag">Burp Suite</span>
+                        <span class="tag">IBM DB2 / MySQL</span>
+                        <span class="tag">XAMPP / Apache</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects &amp; Activities</h2>
+            <div class="projects-grid">
+                <article class="card project-card">
+                    <img src="assets/Hope-CMS.png" alt="Project 1 Screenshot" class="project-img" />
+                    <div class="project-body">
+                        <span class="project-category">Web System</span>
+                        <h3>Hope CMS</h3>
+                        <p>The Hope, Inc. CMS manages customer records, sales history, product catalogue, and user access rights. With the role of being a Quality Assurance, ensuring that intended features are working correcty.</p>
+                        <div class="tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Supabase</span>
+                            <span class="tag">Vercel</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/JanReyValloyas/hopecms" target="_blank" rel="noopener noreferrer">Source Code &rarr;</a>
+                            <a href="https://hopecms-589r.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="card project-card">
+                    <div class="project-body">
+                        <span class="project-category">Examination Website</span>
+                        <h3>EduLearn</h3>
+                        <p>A simple Examination Website, created as a project for Web Deveopment Subject Requirement.</p>
+                        <div class="tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">XAMPP / Apache</span>
+                            <span class="tag">MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="[#]" target="_blank" rel="noopener noreferrer">View Details &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section id="certifications" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Certifications &amp; Achievements</h2>
+            <div class="cert-list">
+                <div class="card cert-row">
+                    <div>
+                        <h3>NoSQL and DBaaS 101</h3>
+                        <p class="muted">IBM &bull; May 3, 2026</p>
+                    </div>
+                    <a href="https://courses.cognitiveclass.ai/certificates/2aa646b366db495b84a78745837151fa" target="_blank" rel="noopener noreferrer" class="cert-link">Credential &nearr;</a>
+                </div>
+                <div class="card cert-row">
+                    <div>
+                        <h3>Oracle Cloud Infrastructure 2025 Certified Foundations Associate</h3>
+                        <p class="muted">Oracle &bull; December 8, 2025</p>
+                    </div>
+                    <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=E8EBFFBE572B620B13B67414F8B0D9C1AA54B7CC052F34BB7A5A83A6F91A8047" target="_blank" rel="noopener noreferrer" class="cert-link">Credential &nearr;</a>
+                </div>
+                <div class="card cert-row">
+                    <div>
+                        <h3>Oracle Data Platform 2025 Certified Foundations Associate</h3>
+                        <p class="muted">Oracle &bull; December 15, 2025</p>
+                    </div>
+                    <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=C9982B7F3CE7A8E91B71462B356651911E91FFEF315E0D599F5A560802EA6C38" target="_blank" rel="noopener noreferrer" class="cert-link">Credential &nearr;</a>
+                </div>
+                <div class="card cert-row">
+                    <div>
+                        <h3>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</h3>
+                        <p class="muted">Oracle &bull; December 22, 2025</p>
+                    </div>
+                    <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=CC435A026DBCF7967C026E82DE1F8E3A3722674F1EE490F3A7B1C82BA2FD2EC5" target="_blank" rel="noopener noreferrer" class="cert-link">Credential &nearr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="section">
+        <div class="container contact-box">
+            <h2>Get In Touch</h2>
+            <p>Feel free to reach out for collaborations, internships, or project inquiries.</p>
+            <div class="contact-links">
+                <a href="mailto:kurtniel22@gmail.com" class="btn btn-primary">kurtniel22@gmail.com</a>
+                <a href="https://github.com/kurtlegarda" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 - Kurtniel Toscano. All rights reserved.</p>
     </div>
+</footer>
 </body>
 </html>
